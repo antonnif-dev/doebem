@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nome": "Ebook 📖",
+        "descricao": "Um delicioso café na cafeteria local!",
+        "pontosNecessarios": 50,
+        "imagem": "https://nexuspro.digital/blog/wp-content/uploads/2017/10/como-criar-um-ebook.jpg"
+    },
+    {
+        "id": 2,
+        "nome": "Crie seu avatar",
+        "descricao": "Assista ao seu filme favorito no cinema da cidade.",
+        "pontosNecessarios": 150,
+        "imagem": "https://via.placeholder.com/150/8BC34A/FFFFFF?text=Cinema"
+    },
+    {
+        "id": 3,
+        "nome": "Crachá (online) de colaborador",
+        "descricao": "Um livro novo, escolhido especialmente para você.",
+        "pontosNecessarios": 100,
+        "imagem": "https://via.placeholder.com/150/F5DEB3/333333?text=Livro"
+    },
+    {
+        "id": 4,
+        "nome": "Vale-Compras R$50 💰",
+        "descricao": "Use em qualquer loja parceira DoeBem.",
+        "pontosNecessarios": 300,
+        "imagem": "https://via.placeholder.com/150/9370DB/FFFFFF?text=Vale50"
+    },
+    {
+        "id": 5,
+        "nome": "Mês de Streaming Grátis 📺",
+        "descricao": "Um mês de sua plataforma de streaming favorita.",
+        "pontosNecessarios": 200,
+        "imagem": "https://via.placeholder.com/150/8BC34A/FFFFFF?text=Streaming"
+    }
+]

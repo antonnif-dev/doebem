@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "nome": "ONG Abrigo Amigo",
+        "endereco": "Rua das Flores, 123, Centro",
+        "cidade": "Ibirité",
+        "estado": "MG",
+        "horario": "Seg-Sex: 09h-17h",
+        "categorias": ["Roupas", "Alimentos", "Brinquedos"]
+    },
+    {
+        "id": 2,
+        "nome": "Igreja da Comunidade",
+        "endereco": "Av. Principal, 456, Bairro Novo",
+        "cidade": "Ibirité",
+        "estado": "MG",
+        "horario": "Ter, Qui: 14h-18h",
+        "categorias": ["Alimentos", "Roupas", "Livros"]
+    },
+    {
+        "id": 3,
+        "nome": "Posto de Coleta Ecológica BH",
+        "endereco": "Estrada Velha, 789, Industrial",
+        "cidade": "Belo Horizonte",
+        "estado": "MG",
+        "horario": "Seg-Sab: 08h-12h",
+        "categorias": ["Eletrônicos", "Roupas"]
+    },
+    {
+        "id": 4,
+        "nome": "Biblioteca Municipal Contagem",
+        "endereco": "Praça Central, S/N, Centro",
+        "cidade": "Contagem",
+        "estado": "MG",
+        "horario": "Seg-Sex: 09h-18h",
+        "categorias": ["Livros"]
+    },
+    {
+        "id": 5,
+        "nome": "Associação Betim Solidária",
+        "endereco": "Rua da Caridade, 50, Bairro Jardim",
+        "cidade": "Betim",
+        "estado": "MG",
+        "horario": "Seg, Qua, Sex: 09h-16h",
+        "categorias": ["Roupas", "Brinquedos"]
+    },
+    {
+        "id": 6,
+        "nome": "Centro de Apoio Uberlândia",
+        "endereco": "Av. Uberlândia, 200, Centro",
+        "cidade": "Uberlândia",
+        "estado": "MG",
+        "horario": "Ter, Qui: 13h-17h",
+        "categorias": ["Alimentos"]
+    }
+]

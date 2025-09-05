@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoeBem - Meu Perfil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1>DoeBem</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="doar.html">Doar</a></li>
+                    <li><a href="premios.html">Prêmios</a></li>
+                    <li><a href="perfil.html" id="nav-perfil" style="display:none;">Meu Perfil</a></li>
+                    <li><a href="login.html" id="nav-login">Entrar / Cadastrar</a></li>
+                </ul>
+            </nav>
+            <div class="user-info" id="user-header-info" style="display:none;">
+                <span id="header-user-name"></span> | Pontos: <span id="header-user-points"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="profile-section">
+            <h2>Meu Perfil</h2>
+            <div class="profile-details">
+                <p><strong>Nome:</strong> <span id="profile-name"></span></p>
+                <p><strong>Cidade:</strong> <span id="profile-city"></span></p>
+                <p><strong>Pontuação Atual:</strong> <span id="profile-points"></span></p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="points-progress-bar"></div>
+                </div>
+                <p class="progress-text">Seu progresso para o próximo prêmio!</p>
+            </div>
+
+            <h3>Prêmios Liberados</h3>
+            <ul id="liberated-awards-list">
+                </ul>
+
+            <h3>Histórico de Doações</h3>
+            <ul id="donation-history">
+                </ul>
+
+            <button id="logout-btn" class="btn btn-secondary">Sair</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 DoeBem. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/doacoes.js"></script> <script src="js/premios.js"></script> <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            updateHeaderUserInfo();
+            displayUserProfile();
+            displayLiberatedAwards(); // Nova chamada para exibir os prêmios liberados
+            document.getElementById('logout-btn').addEventListener('click', logout);
+        });
+    </script>
+</body>
+</html>

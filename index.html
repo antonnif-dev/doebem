@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoeBem - Sua Plataforma de Doações com Recompensas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1>DoeBem</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="doar.html">Doar</a></li>
+                    <li><a href="premios.html">Prêmios</a></li>
+                    <li><a href="perfil.html" id="nav-perfil" style="display:none;">Meu Perfil</a></li>
+                    <li><a href="login.html" id="nav-login">Entrar / Cadastrar</a></li>
+                </ul>
+            </nav>
+            <div class="user-info" id="user-header-info" style="display:none;">
+                <span id="header-user-name"></span> | Pontos: <span id="header-user-points"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container hero">
+        <section class="hero-content">
+            <h2>Transforme o que você não usa em algo novo para você e para o mundo!</h2>
+            <p>Doe objetos que você não usa mais e ganhe pontos que podem ser trocados por prêmios incríveis!</p>
+            <div class="hero-buttons">
+                <a href="doar.html" class="btn btn-primary">Quero doar</a>
+                <a href="login.html" class="btn btn-secondary">Entrar / Cadastrar</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DoeBem. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script>
+        // Carrega as informações do usuário ao carregar a página
+        document.addEventListener('DOMContentLoaded', updateHeaderUserInfo);
+    </script>
+</body>
+</html>

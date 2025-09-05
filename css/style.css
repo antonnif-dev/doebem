@@ -1,0 +1,711 @@
+:root {
+    --primary-color: #9370DB;
+    --secondary-color: #8BC34A;
+    --tertiary-color: #F5DEB3;
+    --text-color: #333;
+    --light-text-color: #666;
+    --background-color: #F9F9F9;
+    --card-background: #FFFFFF;
+    --border-color: #E0E0E0;
+    --error-color: #D32F2F;
+    --success-color: #4CAF50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    padding: 5px;
+    display: block;
+}
+
+header nav ul li a:hover {
+    color: var(--tertiary-color);
+}
+
+.user-info {
+    font-size: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin-top: 10px;
+    display: none;
+    align-items: center;
+    gap: 5px;
+}
+
+main {
+    flex: 1;
+    padding: 20px 0;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 300px;
+    /* Altura menor em mobile */
+    background: linear-gradient(rgba(147, 112, 219, 0.8), rgba(139, 195, 74, 0.8)), url('https://via.placeholder.com/600x300/9370DB/FFFFFF?text=DoeBem+Hero+Mobile') no-repeat center center/cover;
+    color: white;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    /* Padding interno */
+}
+
+.hero-content h2 {
+    font-size: 1.8em;
+    /* Fonte menor */
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+    font-size: 0.95em;
+    /* Fonte menor */
+    margin-bottom: 25px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    /* Botões empilhados em mobile */
+    gap: 15px;
+    /* Espaçamento entre os botões */
+}
+
+/* --- Botões (Mobile First) --- */
+.btn {
+    display: block;
+    /* Ocupa toda a largura disponível */
+    width: 90%;
+    /* Ajusta a largura dos botões */
+    max-width: 280px;
+    /* Limita a largura máxima */
+    margin: 0 auto;
+    /* Centraliza os botões */
+    padding: 10px 20px;
+    /* Padding menor */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95em;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #7B5CD8;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #7CB342;
+    transform: translateY(-2px);
+}
+
+.btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* --- Formulários de Login/Cadastro com Abas (Mobile First) --- */
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* Alinha no topo para que o formulário não seja cortado */
+    padding: 20px 0;
+    /* Ajuste o padding da página */
+    min-height: auto;
+    /* Remove min-height fixo */
+}
+
+.login-cadastro-container {
+    background-color: var(--card-background);
+    padding: 25px;
+    /* Padding menor */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 95%;
+    /* Ocupa quase toda a largura */
+    max-width: 400px;
+    /* Limite em mobile */
+    text-align: center;
+    margin: 20px auto;
+    /* Centraliza verticalmente */
+}
+
+.login-cadastro-container h2 {
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+    /* Abas empilhadas em mobile */
+    margin-bottom: 15px;
+    border-bottom: none;
+    /* Remove borda inferior */
+}
+
+.tab-button {
+    background-color: transparent;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--light-text-color);
+    cursor: pointer;
+    transition: color 0.3s ease, border-left 0.3s ease;
+    /* Transição para borda esquerda */
+    flex: 1;
+    text-align: left;
+    /* Alinha texto à esquerda */
+    border-left: 3px solid transparent;
+    /* Borda esquerda invisível por padrão */
+}
+
+.tab-button.active {
+    color: var(--primary-color);
+    border-left: 3px solid var(--primary-color);
+    /* Borda esquerda para ativa */
+    background-color: rgba(147, 112, 219, 0.1);
+    /* Um leve fundo para a aba ativa */
+}
+
+.tab-button:hover:not(.active) {
+    color: var(--primary-color);
+    background-color: rgba(147, 112, 219, 0.05);
+}
+
+.tab-content {
+    display: none;
+    padding-top: 15px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h3 {
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.form-group input,
+.form-group select {
+    /* Estiliza o select também */
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.message {
+    margin-top: 15px;
+    padding: 8px;
+    font-size: 0.9em;
+}
+
+/* --- Seções de Categorias (Doar - Mobile First) --- */
+.section-doar h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    /* Botões de categoria empilhados */
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    background-color: var(--tertiary-color);
+    color: var(--text-color);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Centraliza ícone e texto */
+    gap: 10px;
+    width: 100%;
+    /* Ocupa largura total */
+}
+
+.category-btn:hover {
+    background-color: #EEDDCC;
+    transform: translateY(-3px);
+}
+
+/* --- Cards de Locais de Doação e Prêmios (Mobile First) --- */
+.locais-grid,
+.premios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* Uma coluna em mobile */
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    /* Padding menor */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    font-size: 1.3em;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 0.9em;
+    margin-bottom: 6px;
+}
+
+.card .card-actions {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    /* Botões de ação empilhados */
+    gap: 10px;
+}
+
+.card .card-actions .btn {
+    width: 100%;
+    /* Botões de ação ocupam 100% da largura do card */
+    padding: 8px 15px;
+    /* Padding menor */
+    font-size: 0.85em;
+}
+
+/* --- Prêmios Específicos (Mobile First) --- */
+.premio-card img {
+    max-width: 100%;
+    height: 120px;
+    /* Altura menor para imagens de prêmio */
+    object-fit: contain;
+    margin-bottom: 12px;
+    border-radius: 5px;
+}
+
+.premio-card .premio-points {
+    font-size: 1em;
+    margin-top: 8px;
+}
+
+/* --- Perfil do Usuário (Mobile First) --- */
+.profile-section {
+    background-color: var(--card-background);
+    padding: 25px;
+    /* Padding menor */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 95%;
+    max-width: 500px;
+    /* Limite em mobile */
+    margin: 20px auto;
+}
+
+.profile-section h2 {
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+.profile-details p {
+    font-size: 1em;
+    margin-bottom: 8px;
+}
+
+.profile-section h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 1.6em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+}
+
+#donation-history,
+#liberated-awards-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+#donation-history li,
+#liberated-awards-list li {
+    background-color: var(--background-color);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+    /* Itens da lista empilhados */
+    gap: 5px;
+    font-size: 0.9em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+#donation-history li span {
+    font-weight: 500;
+}
+
+#logout-btn {
+    width: 80%;
+    max-width: 200px;
+    margin-top: 25px;
+}
+
+/* --- Barra de Progresso (Mobile First) --- */
+.progress-bar-container {
+    width: 100%;
+    background-color: var(--border-color);
+    border-radius: 10px;
+    height: 20px;
+    /* Altura menor */
+    overflow: hidden;
+    margin-top: 10px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    transition: width 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 0.8em;
+    /* Fonte menor */
+}
+
+.progress-text {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 0.85em;
+    color: var(--light-text-color);
+}
+
+/* --- Rodapé (Mobile First) --- */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+/* --- Modal Styles (Mobile First) --- */
+.modal {
+    display: none;
+    /* ESSENCIAL: Oculto por padrão */
+    position: fixed;
+    /* Fixa na tela */
+    z-index: 1000;
+    /* Garante que fique por cima de outros elementos */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Ocupa a largura total */
+    height: 100%;
+    /* Ocupa a altura total */
+    overflow: auto;
+    /* Permite scroll se o conteúdo for grande */
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Fundo semi-transparente escuro */
+
+    /* Centraliza o conteúdo do modal */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Esta regra faz o modal aparecer SOMENTE quando a classe 'is-active' é adicionada pelo JavaScript */
+.modal.is-active {
+    display: flex;
+    /* Faz o modal ser visível e usa flexbox para centralizar */
+}
+
+.modal-content {
+    background-color: var(--card-background);
+    margin: auto;
+    /* Ajuda na centralização */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 95%;
+    /* Ocupa mais espaço em mobile */
+    max-width: 400px;
+    /* Limite máximo de largura */
+    animation: fadeIn 0.3s ease-out;
+    /* Animação de entrada */
+    display: flex;
+    flex-direction: column;
+    /* Conteúdo interno empilhado */
+}
+
+.modal-header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 15px;
+}
+
+.modal-header h3 {
+    font-size: 1.5em;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.modal-body {
+    flex-grow: 1;
+    /* Permite que o corpo do modal preencha o espaço */
+    margin-bottom: 15px;
+}
+
+.modal-body p {
+    font-size: 1em;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.modal-footer {
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.modal-footer .btn {
+    padding: 8px 20px;
+    font-size: 0.95em;
+    width: auto;
+    display: inline-block;
+}
+
+/* Animação para o modal */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Media Queries */
+
+/* Tablets (landscape) e telas maiores: 768px a 1023px */
+@media (min-width: 768px) {
+    .header-content {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+    }
+
+    header h1 {
+        margin: 0 0 10px 0;
+        font-size: 60px;
+        font-weight: bold;
+    }
+
+    header nav ul {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    header nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+        padding: 5px;
+        display: block;
+    }
+
+    header nav ul li a:hover {
+        color: var(--tertiary-color);
+    }
+
+    .user-info {
+        font-size: 18px;
+        background-color: rgba(255, 255, 255, 0.2);
+        border-radius: 5px;
+        margin-top: 10px;
+        display: none;
+        align-items: center;
+        gap: 5px;
+    }
+
+}
+
+/* Desktops e telas grandes: 1024px e acima */
+@media (min-width: 1024px) {
+    .header-content {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+    }
+
+    header h1 {
+        margin: 0 0 10px 0;
+        font-size: 80px;
+        font-weight: bold;
+    }
+
+    header nav ul {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    header nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+        padding: 5px;
+        display: block;
+    }
+
+    header nav ul li a:hover {
+        color: var(--tertiary-color);
+    }
+
+    .user-info {
+        font-size: 25px;
+        background-color: rgba(255, 255, 255, 0.2);
+        border-radius: 5px;
+        margin-top: 10px;
+        display: none;
+        align-items: center;
+        gap: 5px;
+    }
+
+}
